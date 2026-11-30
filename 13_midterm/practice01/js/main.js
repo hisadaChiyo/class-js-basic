@@ -33,15 +33,33 @@ const addPointBtn = document.getElementById("add-point-btn");
 const resetPointBtn = document.getElementById("reset-point-btn");
 
 let points = 0;
-const point = ;
-points
+const point = points++;
 pointDisplay = `現在のポイント：${point}pt`;
 // ==================================================
 
 // ==================================================
 // 【課題3】パスワードの表示・非表示切替（単元4：属性操作）
 // ==================================================
+const passwordInput = document.getElementById("password-input");
+const togglePwBtn = document.getElementById("toggle-pw-btn");
 
+togglePwBtn.addEventListener("click", () => {
+  // 3. 現在の type 属性の値を取得
+  const currentType = passwordInput.getAttribute("type");
+
+  // 4. if文で条件分岐
+  if (currentType === "password") {
+    // パスワードが見えるようにする
+    passwordInput.setAttribute("type", "text");
+    togglePwBtn.textContent = "非表示";
+    togglePwBtn.classList.add("is-active");
+  } else {
+    // パスワードを隠す（伏せ字に戻す）
+    passwordInput.setAttribute("type", "password");
+    togglePwBtn.textContent = "表示";
+    togglePwBtn.classList.remove("is-active");
+  }
+});
 // ==================================================
 // 【課題4】持ち物リストの追加・表示（単元5：配列とfor文）
 // ==================================================
