@@ -73,7 +73,6 @@ togglePwBtn.addEventListener("click", () => {
 // ==================================================
 // 【課題4】持ち物リストの追加・表示（単元5：配列とfor文）
 // ==================================================
-
 const itemInput = document.getElementById("item-input");
 const addItemBtn = document.getElementById("add-item-btn");
 const itemList = document.getElementById("item-list");
